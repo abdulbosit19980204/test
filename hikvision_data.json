@@ -1,0 +1,1380 @@
+{
+  "users": {
+    "UserInfoSearch": {
+      "searchID": "1",
+      "responseStatusStrg": "MORE",
+      "numOfMatches": 30,
+      "totalMatches": 67,
+      "UserInfo": [
+        {
+          "employeeNo": "03691",
+          "name": "SANJAR ABDURAXIMOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:23:26",
+            "endTime": "2036-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "01981984",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": true,
+          "linkageUserID": 1,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 1,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000012.jpg@WEB000000004191"
+        },
+        {
+          "employeeNo": "02266",
+          "name": "KAMOLIDDIN ATAQULOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:25:37",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "01983095",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": true,
+          "linkageUserID": 1,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000003.jpg@WEB000000004192"
+        },
+        {
+          "employeeNo": "02431",
+          "name": "ABDULBOSIT TO'YCHIYEV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:26:38",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "0204",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": true,
+          "linkageUserID": 1,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000002.jpg@WEB000000004193"
+        },
+        {
+          "employeeNo": "01502",
+          "name": "RAXMAT KARIYEV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:29:15",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "20893315",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000016.jpg@WEB000000004194"
+        },
+        {
+          "employeeNo": "01539",
+          "name": "VIOLETTA KOZINA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:30:09",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "20894426",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000007.jpg@WEB000000004195"
+        },
+        {
+          "employeeNo": "00419",
+          "name": "AZIZBEK ORTIQOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:31:15",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "20895537",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000011.jpg@WEB000000004196"
+        },
+        {
+          "employeeNo": "01661",
+          "name": "CHAROS SHUKURJONOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:33:09",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "29504705",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000006.jpg@WEB000000004197"
+        },
+        {
+          "employeeNo": "01867",
+          "name": "MADINABONU XAMIDOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:35:17",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "29505816",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000005.jpg@WEB000000004198"
+        },
+        {
+          "employeeNo": "02468",
+          "name": "SARVINOZ MAMATKULOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:37:33",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "29506927",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000035.jpg@WEB000000004199"
+        },
+        {
+          "employeeNo": "00384",
+          "name": "ALEKSANDR KONONSEV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:46:36",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "25078244",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000001.jpg@WEB000000004200"
+        },
+        {
+          "employeeNo": "01609",
+          "name": "SAIDXON QILICHOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T22:57:18",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "25079355",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 1,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000004.jpg@WEB000000004201"
+        },
+        {
+          "employeeNo": "01827",
+          "name": "BOBURJON SHOKIROV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:04:04",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "25080466",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000046.jpg@WEB000000004202"
+        },
+        {
+          "employeeNo": "03083",
+          "name": "KSENIYA KIM",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:04:38",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "04260682",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000029.jpg@WEB000000004203"
+        },
+        {
+          "employeeNo": "02680",
+          "name": "ROBIYA XASANOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:08:06",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "04261793",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000039.jpg@WEB000000004204"
+        },
+        {
+          "employeeNo": "00383",
+          "name": "ILSUR XAYRUTDINOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:09:12",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "04262904",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000008.jpg@WEB000000004205"
+        },
+        {
+          "employeeNo": "01831",
+          "name": "GAVXAR ABDUVALIYEVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:11:29",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "33911682",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000052.jpg@WEB000000004206"
+        },
+        {
+          "employeeNo": "02050",
+          "name": "KAROLINA ALAKINA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:12:37",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "33912793",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000009.jpg@WEB000000004207"
+        },
+        {
+          "employeeNo": "01581",
+          "name": "SHOIRA ALLANUROVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:22:02",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "01746457",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000030.jpg@WEB000000004208"
+        },
+        {
+          "employeeNo": "01950",
+          "name": "FERUZAXON AZIZALIYEVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:23:39",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "01747568",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000040.jpg@WEB000000004209"
+        },
+        {
+          "employeeNo": "02001",
+          "name": "SIROJ O'RINBOYEV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:31:50",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "20891093",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 1,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000025.jpg@WEB000000004210"
+        },
+        {
+          "employeeNo": "03261",
+          "name": "ZULAYXO PAZLIDDINOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:32:47",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "29500261",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000038.jpg@WEB000000004211"
+        },
+        {
+          "employeeNo": "01014",
+          "name": "OLGA PETROVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:33:28",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "25071578",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000053.jpg@WEB000000004212"
+        },
+        {
+          "employeeNo": "02681",
+          "name": "ELENA SMETOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:34:22",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "04251794",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000020.jpg@WEB000000004213"
+        },
+        {
+          "employeeNo": "00988",
+          "name": "JAHONGIR SOATOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:37:24",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "33900572",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000028.jpg@WEB000000004214"
+        },
+        {
+          "employeeNo": "02449",
+          "name": "DILMUROD YOQUBOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:38:24",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "01734236",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000014.jpg@WEB000000004215"
+        },
+        {
+          "employeeNo": "02590",
+          "name": "SARDORBEK ABDURAXMONOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:42:04",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "21795917",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000013.jpg@WEB000000004216"
+        },
+        {
+          "employeeNo": "01886",
+          "name": "ELNORA DANIYAROVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:42:46",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "15976734",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000017.jpg@WEB000000004217"
+        },
+        {
+          "employeeNo": "03611",
+          "name": "MIRAKROM NIZOMOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:43:21",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "28491587",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000034.jpg@WEB000000004218"
+        },
+        {
+          "employeeNo": "02457",
+          "name": "VALENTINA TRUSHKOVA",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:44:02",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "31443207",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "female",
+          "numOfCard": 1,
+          "numOfFP": 0,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000010.jpg@WEB000000004219"
+        },
+        {
+          "employeeNo": "01274",
+          "name": "EMIL APPAZOV",
+          "userType": "normal",
+          "onlyVerify": false,
+          "closeDelayEnabled": false,
+          "Valid": {
+            "enable": true,
+            "beginTime": "2025-09-10T23:23:07",
+            "endTime": "2035-09-10T23:59:59",
+            "timeType": "local"
+          },
+          "belongGroup": "",
+          "password": "",
+          "doorRight": "1",
+          "RightPlan": [
+            {
+              "doorNo": 1,
+              "planTemplateNo": "1"
+            }
+          ],
+          "maxOpenDoorTime": 0,
+          "openDoorTime": 0,
+          "roomNumber": 0,
+          "floorNumber": 0,
+          "localUIRight": false,
+          "gender": "male",
+          "numOfCard": 1,
+          "numOfFP": 1,
+          "numOfFace": 1,
+          "groupId": 0,
+          "localAtndPlanTemplateId": 0,
+          "PersonInfoExtends": [
+            {
+              "value": ""
+            }
+          ],
+          "faceURL": "http://192.168.1.253/LOCALS/pic/enrlFace/0/0000000024.jpg@WEB000000004220"
+        }
+      ]
+    }
+  },
+  "cards": {
+    "CardInfoSearch": {
+      "searchID": "1",
+      "responseStatusStrg": "MORE",
+      "numOfMatches": 30,
+      "totalMatches": 66,
+      "CardInfo": [
+        {
+          "employeeNo": "02431",
+          "cardNo": "18446744073609551875",
+          "leaderCard": "",
+          "cardType": "superCard"
+        },
+        {
+          "employeeNo": "00384",
+          "cardNo": "18446744073609551876",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02266",
+          "cardNo": "18446744073609551877",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01609",
+          "cardNo": "18446744073609551878",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01867",
+          "cardNo": "18446744073609551879",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01661",
+          "cardNo": "18446744073609551880",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01539",
+          "cardNo": "18446744073609551881",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00383",
+          "cardNo": "18446744073609551882",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02050",
+          "cardNo": "18446744073609551883",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02457",
+          "cardNo": "18446744073609551886",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00419",
+          "cardNo": "18446744073609551887",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "03691",
+          "cardNo": "18446744073609551888",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02590",
+          "cardNo": "18446744073609551889",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02449",
+          "cardNo": "18446744073609551890",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01014",
+          "cardNo": "18446744073609551891",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01827",
+          "cardNo": "18446744073609551892",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01502",
+          "cardNo": "18446744073609551893",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01886",
+          "cardNo": "18446744073609551894",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01500",
+          "cardNo": "18446744073609551895",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01606",
+          "cardNo": "18446744073609551896",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02681",
+          "cardNo": "18446744073609551897",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01541",
+          "cardNo": "18446744073609551898",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00493",
+          "cardNo": "18446744073609551899",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00488",
+          "cardNo": "18446744073609551900",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00770",
+          "cardNo": "18446744073609551901",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00226",
+          "cardNo": "18446744073609551902",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "01274",
+          "cardNo": "18446744073609551903",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "02001",
+          "cardNo": "18446744073609551904",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "00988",
+          "cardNo": "18446744073609551905",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        },
+        {
+          "employeeNo": "03083",
+          "cardNo": "18446744073609551906",
+          "leaderCard": "",
+          "cardType": "normalCard"
+        }
+      ]
+    }
+  },
+  "attendance_events": {
+    "error": "400 Client Error: Bad Request for url: http://192.168.1.253:80/ISAPI/AccessControl/AcsEvent?format=json",
+    "status_code": 400,
+    "response_text": "{\n\t\"statusCode\":\t6,\n\t\"statusString\":\t\"Invalid Content\",\n\t\"subStatusCode\":\t\"MessageParametersLack\",\n\t\"errorCode\":\t1610612761,\n\t\"errorMsg\":\t\"The message parameter is missing, the required node does not exist.minor\"\n}"
+  }
+}

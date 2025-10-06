@@ -1,0 +1,17 @@
+{
+  "persons": {
+    "error": "404 Client Error: Not Found for url: http://192.168.1.254:80/api/v1/persons",
+    "status_code": 404,
+    "response_text": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center></center>\r\n</body>\r\n</html>\r\n"
+  },
+  "devices": {
+    "error": "404 Client Error: Not Found for url: http://192.168.1.254:80/api/v1/resource/devices",
+    "status_code": 404,
+    "response_text": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center></center>\r\n</body>\r\n</html>\r\n"
+  },
+  "attendance": {
+    "error": "404 Client Error: Not Found for url: http://192.168.1.254:80/api/v1/attendance/reports?startTime=2025-09-01T00%3A00%3A00&endTime=2025-09-23T23%3A59%3A59&department=all",
+    "status_code": 404,
+    "response_text": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center></center>\r\n</body>\r\n</html>\r\n"
+  }
+}
